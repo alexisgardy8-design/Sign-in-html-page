@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <title>Index</title>
+</head>
+<body>
+
+    
+    <style>
+        form {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        body {
+            min-height: 100vh;
+            margin: 0;
+        }
+        label {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 1.2rem;
+            margin-right: 0.5rem;
+        }
+        input {
+            font-family: 'Bitcount Single', monospace;
+            font-size: 1.2rem;
+            padding: 0.2rem 0.4rem;
+            border: 2px solid rgb(13, 179, 185);
+            margin-top: 0.5rem;
+            color:rgb(20, 20, 20);
+        }
+        input[type="checkbox"] {
+            display: inline-block;
+            width: auto;
+            margin-top: 0;
+            transform: scale(1.5);
+            cursor: pointer;
+        }
+        fieldset {
+            border: 2px solid rgb(15, 183, 234);
+            padding: 1rem 2rem;
+            border-radius: 0.5rem;
+            color:blueviolet
+        }
+        legend {
+            font-family: 'Roboto Mono', monospace;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color:blueviolet;
+        }
+        button {
+            margin-top: 1rem;
+            font-size: 1.2rem;
+            padding: 0.3rem 0.6rem;
+            cursor: pointer;
+        }
+
+
+    </style>
+    <form action="">
+        <fieldset>
+            <legend>Login Form</legend>
+            <div>
+                <label for="username">Login:</label><input type="text" id="username">
+            </div>
+            <div>
+                <label for="password">Password:</label><input type="password" id="password">
+            </div>
+            <label for="rememberMe">Remember me:</label><input type="checkbox" id="rememberMe">
+            
+        </fieldset>
+        <button type="submit">
+            Sign in
+        </button>
+        
+    </form>
+    <script>
+        function onSubmit(event){
+            console.log(event)
+        }
+        const form = document.querySelector('form');
+        form.addEventListener('submit', onSubmit);
+        const usernameInput = document.querySelector('#username');
+        const passwordInput = document.querySelector('#password');
+    </script>
+</body>
+</html>
